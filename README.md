@@ -53,3 +53,8 @@ Contributions are welcomed! Please free to submit a PR.
 ### Disclaimer
 
 This is not officially associated with Marketaux api. It is a third party implementation of the api with a MCP Server.
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/zolo-ryan-marketauxmcpserver).
+
